@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<nav>
+  <a href="home.html">Home</a>
+  <a href="inscrição.html">Inscrição</a>
+  <a href="acessibilidade.html">Acessibilidade</a>
+</nav>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#353535",
+              "inverse-on-surface": "#303030",
+              "on-primary": "#002f67",
+              "surface-bright": "#393939",
+              "on-error-container": "#ffdad6",
+              "on-error": "#690005",
+              "outline": "#8c909e",
+              "on-secondary-container": "#a5b9e2",
+              "on-secondary-fixed-variant": "#34476a",
+              "tertiary-container": "#983c00",
+              "tertiary-fixed": "#ffdbcc",
+              "secondary-fixed-dim": "#b3c7f1",
+              "on-secondary": "#1c3053",
+              "error": "#ffb4ab",
+              "surface": "#131313",
+              "primary": "#acc7ff",
+              "on-secondary-fixed": "#041b3c",
+              "tertiary": "#ffb694",
+              "on-tertiary-fixed": "#351000",
+              "surface-tint": "#acc7ff",
+              "secondary-fixed": "#d7e2ff",
+              "primary-fixed": "#d7e2ff",
+              "inverse-surface": "#e2e2e2",
+              "background": "#131313",
+              "inverse-primary": "#115cb9",
+              "on-primary-container": "#bbd0ff",
+              "primary-fixed-dim": "#acc7ff",
+              "surface-variant": "#353535",
+              "on-tertiary": "#561f00",
+              "tertiary-fixed-dim": "#ffb694",
+              "error-container": "#93000a",
+              "on-primary-fixed-variant": "#004491",
+              "surface-container-high": "#2a2a2a",
+              "outline-variant": "#424752",
+              "surface-dim": "#131313",
+              "on-tertiary-container": "#ffc2a7",
+              "surface-container-low": "#1b1b1b",
+              "on-primary-fixed": "#001a40",
+              "surface-container-lowest": "#0e0e0e",
+              "secondary": "#b3c7f1",
+              "on-surface": "#e2e2e2",
+              "surface-container": "#1f1f1f",
+              "on-surface-variant": "#c2c6d4",
+              "primary-container": "#0056b3",
+              "on-background": "#e2e2e2",
+              "secondary-container": "#36496d",
+              "on-tertiary-fixed-variant": "#7b2f00"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+        }
+        /* Custom scrollbar for premium feel */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #131313; }
+        ::-webkit-scrollbar-thumb { background: #353535; border-radius: 10px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-neutral-950/70 backdrop-blur-xl shadow-2xl shadow-black/40 h-20 flex items-center justify-between px-6 no-border bg-neutral-900">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-blue-400 dark:text-blue-300 active:scale-95 transition-transform cursor-pointer" data-icon="menu">menu</span>
+<h1 class="font-manrope font-bold tracking-tight text-xl font-extrabold text-blue-100 uppercase tracking-widest">The Scholarly Kinetic</h1>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<nav class="flex gap-6">
+<a class="text-blue-400 font-bold font-manrope hover:text-blue-200 transition-colors duration-300" href="#">Home</a>
+<a class="text-neutral-400 font-manrope hover:text-blue-200 transition-colors duration-300" href="#">Inscrição</a>
+<a class="text-neutral-400 font-manrope hover:text-blue-200 transition-colors duration-300" href="#">Acessibilidade</a>
+</nav>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest border border-outline-variant/20 overflow-hidden">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="User profile avatar close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjt4Y4UsbQtemqk9ZzavREkdsxqw7nFSaX9CRH1C44gxgw22-O7f49n2Uklo-DMePb6jI1KePC0mz61qOCD9OU7BIc5zNRtf1QoK9BXy5-1Wlfm1idF26pNFlk5YsjU29OIxx8bgp766MSMbsLwBKhwY_AHk97oqdcpPSMkylA7_mPR0d_BeCCFWuwadx27jofphze4WYpDL9eCIcHEZ8fEKv8kw3kCRHlUTjP24pmG_P9wzr-sUe6340YrcTeFjZOU_MgD-FN0pRv"/>
+</div>
+</div>
+<!-- Mobile Avatar -->
+<div class="md:hidden w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="User profile avatar close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV-aS-pmB-ZrC8ZdTApHcFQNlcSEAqRX181IlBBdnBpxJ-5GV8StI5VgfyBH8SJJh8WxLEixrtOtKPnnH0XYXB1jRnjFu4UtIxxmT8HyCGiep7OaKkyNmmonDzlrWjWGhRofrTbsSLHXtlf3xRDOAnJFDxxJa-lyB2QB6SG5BH7EoQCpgHG3Gp8CJjKXb2EcOeU56ca5wo157viZlepSAkZ5ldelz9ENsNdfZTKyKOSXMRaJFW51vphcDMET5oVWzsqcN5_y3kEDiG"/>
+</div>
+</header>
+<main class="pt-20 pb-24">
+<!-- Hero Section: The Digital Curator Style -->
+<section class="relative min-h-[530px] flex items-center px-6 md:px-12 py-12 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/20 to-transparent opacity-50"></div>
+<div class="absolute top-1/4 -right-20 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+</div>
+<div class="relative z-10 max-w-5xl">
+<span class="inline-block px-4 py-1.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-xs font-bold tracking-widest uppercase mb-6">Inclusividade em TI</span>
+<h2 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tight mb-8">
+                    Conectando Saberes, <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Expandindo Fronteiras.</span>
+</h2>
+<p class="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed mb-10">
+                    O portal definitivo para a vanguarda acadêmica da tecnologia. Explore eventos selecionados que definem o futuro da computação e da inclusão digital.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary font-bold px-8 py-4 rounded-full hover:bg-primary-fixed-dim transition-all shadow-lg shadow-primary/20 active:scale-95">
+                        Explorar Eventos
+                    </button>
+<button class="bg-transparent border border-outline-variant/20 text-primary font-bold px-8 py-4 rounded-full hover:bg-surface-container-high transition-all active:scale-95">
+                        Saiba Mais
+                    </button>
+</div>
+</div>
+</section>
+<!-- Events Section: Bento-ish Grid -->
+<section class="px-6 md:px-12 py-16">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="max-w-xl">
+<h3 class="font-headline text-3xl font-bold text-on-surface mb-2">Próximos Eventos</h3>
+<div class="h-1 w-20 bg-primary rounded-full"></div>
+</div>
+<div class="flex gap-2">
+<span class="text-on-surface-variant text-sm font-label">Filtrar por:</span>
+<span class="text-primary text-sm font-bold cursor-pointer">Todos os eventos</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-4px] hover:shadow-2xl hover:shadow-black/60">
+<div class="h-48 w-full bg-surface-container-highest relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Technological conference stage with blue lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6XO3Tbn2A6Jg7Rbk1Udz3C6icID4NRPxcTH6Hs9P41ijNrNvPY8H2_if1_bRSu9NZUVdOtzE1dCqwrAyum4auwAsVPQnPXu_ln2ixguqX_e-RVm-n4xFwU7-nOZcelqgVErbHEU10VP6xzEw2negoxGeRk42DjXZJibRO_G5G2T56NKgIjSirKG_zKBT2tRvxv6kM0rBGx8miiv4oIw6oFbrqKYCdWzHBVGYkJ6zjmVjrxRq89BGXafLZ8HNlFEjJ80THTcbCin5X"/>
+<div class="absolute top-4 left-4 bg-surface/80 backdrop-blur-md px-3 py-1 rounded-lg">
+<span class="text-primary font-bold text-xs uppercase">Simpósio</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+<span class="font-label text-xs font-semibold">15 OUT, 2024</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-on-surface mb-3">IA Ética e Sociedade</h4>
+<p class="font-body text-sm text-on-surface-variant mb-6 line-clamp-2 leading-relaxed">
+                            Um debate profundo sobre as implicações sociais e éticas do desenvolvimento de inteligência artificial em larga escala.
+                        </p>
+<button class="w-full bg-primary-container text-on-primary-container font-bold py-3 rounded-full hover:bg-primary transition-all active:scale-95">
+                            Inscrever-se
+                        </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-4px] hover:shadow-2xl hover:shadow-black/60">
+<div class="h-48 w-full bg-surface-container-highest relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Team of diverse people working on code" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3AcqZGCdSsYjA82BkTviaUgnZnuwgAO0hIos9Pf0QcgVI-1LoENrYH21x-Wquq0hr9cl02q3Y_f71sJnVjdmaFCMpPzdYE509I_1oLuCq63rdU2jeAcdi0ZmKPP0QFXlG_JQ3v3uddDrRNcpmAQKTv4CcAZbIU4CC04JJjzHREExaFi_3NmZQSVVy9_IK_4ACH3NchIW-4zxaBfatemwk7pLX65Iaf49iDdOmGxVWohhq3FG7Q8h8voYBKdkOObrVWz8GEqHlRDKR"/>
+<div class="absolute top-4 left-4 bg-tertiary-container/80 backdrop-blur-md px-3 py-1 rounded-lg">
+<span class="text-on-tertiary-container font-bold text-xs uppercase">Workshop</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+<span class="font-label text-xs font-semibold">22 OUT, 2024</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-on-surface mb-3">Acessibilidade no Front-end</h4>
+<p class="font-body text-sm text-on-surface-variant mb-6 line-clamp-2 leading-relaxed">
+                            Oficina prática sobre implementação de padrões WCAG e criação de interfaces inclusivas para todos os usuários.
+                        </p>
+<button class="w-full bg-primary-container text-on-primary-container font-bold py-3 rounded-full hover:bg-primary transition-all active:scale-95">
+                            Inscrever-se
+                        </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden transition-all duration-300 hover:translate-y-[-4px] hover:shadow-2xl hover:shadow-black/60">
+<div class="h-48 w-full bg-surface-container-highest relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Cybersecurity matrix binary code on screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9PmJRRAyqsa9WtWqqvruz_TdIEIoq_8yZ2o-TiGNnX97wcEuiA2OJrb11SqABwHBnI4XDcquIx5iWxidFVFW7gOAappfFIV-xusdrRtd6dKxglXGaE4osZUgMguoAmd4W3T_mICQpAWVY9HbHtAleLlTB4JRWvcVA2F35SG7lQtgxFLCkzWwyxQnD4RtPsteSJVFhxhdzHaUhzZlFImU0fMLlTVg-q-0itqXMI9eikTcXmBawEcFaBDVPpxnc2zOL8lRBZomzLIG0"/>
+<div class="absolute top-4 left-4 bg-surface/80 backdrop-blur-md px-3 py-1 rounded-lg">
+<span class="text-primary font-bold text-xs uppercase">Congresso</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 mb-3 text-primary">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+<span class="font-label text-xs font-semibold">05 NOV, 2024</span>
+</div>
+<h4 class="font-headline text-xl font-bold text-on-surface mb-3">CyberSecurity Summit 2024</h4>
+<p class="font-body text-sm text-on-surface-variant mb-6 line-clamp-2 leading-relaxed">
+                            As últimas tendências em defesa cibernética, criptografia quântica e segurança de dados em nuvem.
+                        </p>
+<button class="w-full bg-primary-container text-on-primary-container font-bold py-3 rounded-full hover:bg-primary transition-all active:scale-95">
+                            Inscrever-se
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-950 w-full py-12 px-8">
+<div class="bg-neutral-900 h-px mb-8 max-w-7xl mx-auto"></div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<span class="font-manrope font-black text-blue-400 text-lg mb-2 uppercase tracking-tighter">The Scholarly Kinetic</span>
+<p class="font-inter text-xs text-neutral-500 text-center md:text-left">© 2024 The Scholarly Kinetic. Cultivating Inclusive Excellence in IT.</p>
+</div>
+<div class="flex gap-6">
+<a class="font-inter text-xs text-neutral-500 hover:text-blue-300 transition-all" href="#">Privacidade</a>
+<a class="font-inter text-xs text-neutral-500 hover:text-blue-300 transition-all" href="#">Termos</a>
+<a class="font-inter text-xs text-neutral-500 hover:text-blue-300 transition-all" href="#">Contato</a>
+<a class="font-inter text-xs text-neutral-500 hover:text-blue-300 transition-all" href="#">Suporte</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-3xl bg-neutral-950/80 backdrop-blur-2xl h-20 px-4 pb-safe flex justify-around items-center no-border bg-neutral-800 shadow-[0_-10px_30px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center bg-blue-900/40 text-blue-200 rounded-2xl px-5 py-2 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 hover:text-neutral-300 hover:bg-neutral-800/50 transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="assignment_ind">assignment_ind</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">Inscrição</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-500 hover:text-neutral-300 hover:bg-neutral-800/50 transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="accessibility_new">accessibility_new</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide">Acessibilidade</span>
+</a>
+</nav>
+</body></html>
